@@ -22,3 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# clés SSH : ne jamais versionner
+raynaldev
+raynaldev.pub
+*.pem
+id_*
